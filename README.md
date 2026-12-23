@@ -1,44 +1,44 @@
 # Conversational Voice AI Platform — Case Study
 
-**Engineered by [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)** · Valencia, España · Remote-first
+**Engineered by [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)** · Valencia, España · Remote-first
 
-**Plataforma SaaS multi-engine para configuración de agentes de voz IA conversacionales en menos de 2 minutos: comerciales B2B configuran demos personalizadas (triaje · citas · FAQs) que reciben llamadas reales de leads finales en número telefónico geográfico. Stack Next.js 14 + dos motores de voice AI conversacional coexistiendo (OpenAI Realtime gpt-4o-realtime via Legacy SIP PBX en producción + ElevenLabs Conversational AI eleven_flash_v2_5 con SIP BYOC en Fase 2) + telefonía SIP enterprise + N8N workflow engine para tools (transferencia, reserva en Google Calendar, consultas de catálogo) + Google Calendar multi-SA pool + validación SMS gate + MySQL multi-tenant en VPS con SSH tunnel. Entregado a operador BPO de contact center bajo NDA con disciplina institucional: 32 ADRs versionadas, 2 119 tests passing, validación de contratos prompt-tool-payload con 3 invariantes testables (C1/C2/C3), idempotencia transaccional con `SELECT FOR UPDATE`, defensas OWASP A5 (6 headers HTTP), reconciliación eventual con orphans table para integraciones externas no transaccionales, Fase 1 en producción 50+ días sin incidente con Fase 2 desarrollada en branch aislado sin tocar código vivo.**
+**Plataforma SaaS multi-engine para configuración de agentes de voz IA conversacionales durante la propia reunión de venta: comerciales B2B configuran demos personalizadas (triaje · citas · FAQs) que reciben llamadas reales de leads finales en número telefónico geográfico. Stack Next.js 14 + ElevenLabs Conversational AI (eleven_flash_v2_5) con SIP BYOC en producción desde junio de 2026, tras una Fase 1 también en producción con OpenAI Realtime (gpt-4o-realtime) via Legacy SIP PBX + telefonía SIP enterprise + N8N workflow engine para tools (transferencia, reserva en Google Calendar, consultas de catálogo) + Google Calendar multi-SA pool + validación SMS gate + MySQL multi-tenant en VPS con SSH tunnel. Entregado a operador BPO de contact center bajo NDA con disciplina institucional: 30+ ADRs versionadas, 2 778 tests passing, validación de contratos prompt-tool-payload con 3 invariantes testables (C1/C2/C3), idempotencia transaccional con `SELECT FOR UPDATE`, defensas OWASP A5 (6 headers HTTP), reconciliación eventual con orphans table para integraciones externas no transaccionales. Fase 2 desarrollada en branch aislado sin tocar código vivo y llevada a producción en junio de 2026.**
 
 [![Type](https://img.shields.io/badge/type-case%20study%20%C2%B7%20anonymized-blue.svg)](#sobre-este-case-study)
-[![Status](https://img.shields.io/badge/status-fase%201%20producci%C3%B3n%20%C2%B7%20fase%202%20staging-success.svg)](#estado)
+[![Status](https://img.shields.io/badge/status-en%20producci%C3%B3n%20desde%2006%2F2026%20%C2%B7%20c%C3%B3digo%20entregado%2011%2F2026-success.svg)](#estado)
 [![Role](https://img.shields.io/badge/role-AI%20Systems%20Engineer%20%C2%B7%20Production%20LLM-blueviolet.svg)](#contacto)
 [![Engineering Doctrine](https://img.shields.io/badge/engineering%20doctrine-5%20protocols-9cf.svg)](#sistema-operativo-de-ingeniería-del-autor)
 [![Voice AI Engines](https://img.shields.io/badge/voice%20AI%20engines-OpenAI%20Realtime%20%2B%20ElevenLabs%20Conversational-9cf.svg)](#stack-técnico)
 [![Stack](https://img.shields.io/badge/stack-Next.js%2014%20%7C%20Voice%20AI%20%7C%20SIP%20BYOC%20%7C%20MySQL%20%7C%20N8N-informational.svg)](#stack-técnico)
 [![Compliance](https://img.shields.io/badge/compliance-GDPR%20%C2%B7%20PII%20%C2%B7%20audit%20trail%20%C2%B7%20OWASP%20A5-orange.svg)](#compliance-y-seguridad)
 
-<sub>Última actualización: 2026-05-18</sub>
+<sub>Última actualización: 2026-12-23</sub>
 
 <table>
 <tr>
-<td align="center" width="25%"><sub>VOICE AI EN PRODUCCIÓN</sub><br/><b>2 motores conversacionales</b><br/><sub>OpenAI Realtime (gpt-4o-realtime) F1 · ElevenLabs Conversational (eleven_flash_v2_5) F2 · SIP BYOC enterprise · multi-engine coexisting sin modificar PBX legacy</sub></td>
+<td align="center" width="25%"><sub>VOICE AI EN PRODUCCIÓN</sub><br/><b>ElevenLabs Conversational AI</b><br/><sub>eleven_flash_v2_5 · SIP BYOC enterprise sin modificar el PBX legacy · agentes, Knowledge Base y números provisionados por API · Fase 1 en producción con OpenAI Realtime hasta 09/2026</sub></td>
 <td align="center" width="25%"><sub>CONFIGURACIÓN ULTRA-RÁPIDA</sub><br/><b>&lt; 2 min comercial → demo activa</b><br/><sub>3 templates dinámicos (triaje · citas · FAQs) · template estático renderizado en creación · prompt + tools + número geográfico listos para llamada real</sub></td>
-<td align="center" width="25%"><sub>DISCIPLINA INSTITUCIONAL</sub><br/><b>32 ADRs · 2 119 tests passing</b><br/><sub>contratos prompt-tool-payload validados (C1/C2/C3) · 20+ invariantes Fase 2 (INV-001 a INV-022) · cero incidentes producción 50+ días</sub></td>
+<td align="center" width="25%"><sub>DISCIPLINA INSTITUCIONAL</sub><br/><b>30+ ADRs · 2 778 tests passing</b><br/><sub>contratos prompt-tool-payload validados (C1/C2/C3) · 20+ invariantes Fase 2 (INV-001 a INV-022) · cada cambio en producción con evidence pack y verificación E2E</sub></td>
 <td align="center" width="25%"><sub>INTEGRACIONES CRÍTICAS</sub><br/><b>5 sistemas externos coordinados</b><br/><sub>OpenAI · ElevenLabs · Legacy SIP PBX (PBX) · N8N (tools) · Google Calendar (multi-SA) · SMS gate · webhooks Basic Auth · orphans table para reconciliación eventual</sub></td>
 </tr>
 </table>
 
-> **Para founding / staff AI roles** — dos motores de voice AI conversacional coexistiendo en producción con SIP BYOC enterprise, contratos prompt-tool-payload validados como invariantes testables (C1/C2/C3), prompt rendering estático en creación para garantizar inmutabilidad y auditabilidad post-incidente, sanitización defensiva de datos de usuario en interpolación a LLM templates, validación de costos pre-ejecución contra cuotas de terceros (límite 5 min/trunk/día enforced, alerta 70 % mensual).
+> **Para founding / staff AI roles** — dos motores de voice AI conversacional integrados sobre la misma plataforma (OpenAI Realtime en Fase 1, ElevenLabs con SIP BYOC enterprise en producción desde junio de 2026), contratos prompt-tool-payload validados como invariantes testables (C1/C2/C3), prompt rendering estático en creación para garantizar inmutabilidad y auditabilidad post-incidente, sanitización defensiva de datos de usuario en interpolación a LLM templates, validación de costos pre-ejecución contra cuotas de terceros (límite 5 min/trunk/día enforced, alerta 70 % mensual).
 >
-> **Para clientes B2B / fractional CTO** — case-study de delivery completo a operador BPO de contact center con clientes B2C: Fase 1 en producción 50+ días sin incidente, Fase 2 en branch aislado con 2 119 tests verdes y staging deployado vía Cloudflare Tunnel, multi-tenant sobre VPS heredado del cliente con SSH tunnel, 32 ADRs versionadas con plantilla fija, 6 headers HTTP de seguridad OWASP A5, 20+ invariantes Fase 2 documentadas antes de kickoff, sistema de branching (kamil_v2 + sub-ramas f2/*) que protege producción durante desarrollo paralelo.
+> **Para clientes B2B / fractional CTO** — case-study de delivery completo a operador BPO de contact center con clientes B2C: Fase 1 en producción con OpenAI Realtime, Fase 2 desarrollada en branch aislado y en producción con ElevenLabs desde junio de 2026, 2 778 tests verdes, multi-tenant sobre VPS heredado del cliente con SSH tunnel, 30+ ADRs versionadas con plantilla fija, 6 headers HTTP de seguridad OWASP A5, 20+ invariantes Fase 2 documentadas antes de kickoff, sistema de branching (kamil_v2 + sub-ramas f2/*) que protege producción durante desarrollo paralelo.
 
 ---
 
 ## Sobre este case-study
 
-Este repositorio describe una **plataforma de configuración de agentes de voz IA conversacionales para negocios B2B**, entregada a un operador BPO de contact center con clientes finales B2C en verticales de formación y servicios profesionales. La plataforma permite a comerciales B2B configurar una demo personalizada en menos de 2 minutos durante una reunión de venta con un prospect: el sistema le entrega al comercial **un número telefónico geográfico llamable** vinculado a un agente de voz IA personalizado con el catálogo, criterios de triaje y reglas de negocio del cliente final.
+Este repositorio describe una **plataforma de configuración de agentes de voz IA conversacionales para negocios B2B**, entregada a un operador BPO de contact center con clientes finales B2C en verticales de formación y servicios profesionales. La plataforma permite a comerciales B2B configurar una demo personalizada durante una reunión de venta con un prospect: el sistema le entrega al comercial **un número telefónico geográfico llamable** vinculado a un agente de voz IA personalizado con el catálogo, criterios de triaje y reglas de negocio del cliente final.
 
 **Identidad del cliente BPO, nombres comerciales de los sub-clientes B2C, identificadores de telefonía, IPs de infraestructura, volúmenes absolutos del negocio y catálogo específico de productos no se mencionan** por consideraciones contractuales. La narrativa técnica aplica al patrón general "plataforma multi-tenant de voice AI configurable con tools dinámicos" — extrapolable a múltiples verticales (academia online · clínicas · seguros · servicios financieros · marketplaces de servicios · agencias inmobiliarias).
 
 **Estado de las fases:**
 
-- **Fase 1**: plataforma con OpenAI Realtime via Legacy SIP PBX — en producción 50+ días sin reseteo, sin incidente.
-- **Fase 2**: introducción de ElevenLabs Conversational AI con SIP BYOC enterprise + 3 agentes especializados (triaje · citas · FAQs personalizados con Knowledge Base nativa) + unificación de flujo público 24 h + validación SMS gate — desarrollo completado en branch aislado, 2 119 tests verdes, staging deployado, pendiente kickoff de cliente.
+- **Fase 1**: plataforma con OpenAI Realtime via Legacy SIP PBX, en producción hasta septiembre de 2026.
+- **Fase 2**: ElevenLabs Conversational AI con SIP BYOC enterprise + 3 agentes especializados (triaje · citas · FAQs personalizados con Knowledge Base nativa) + flujo público 24 h + validación SMS gate. **En producción desde el 30/06/2026**; 2 778 tests verdes (noviembre de 2026).
 
 ---
 
@@ -242,7 +242,7 @@ flowchart TB
 | | Tailwind CSS | 3.4.10 | Styling utility-first |
 | | NextAuth.js | 4.24.10 | Auth del panel admin |
 | | Zod | 3.23.8 | Validación de payloads |
-| **Voice AI Engines** | OpenAI Realtime | `gpt-4o-realtime` | Fase 1 producción · WebRTC bidireccional |
+| **Voice AI Engines** | OpenAI Realtime | `gpt-4o-realtime` | Fase 1 (hasta 09/2026) · WebRTC bidireccional |
 | | ElevenLabs Conversational AI | `eleven_flash_v2_5` | Fase 2 · SIP BYOC · KB nativa |
 | **Telefonía** | Legacy SIP PBX (PBX) | Heredado | Fase 1 · trunks SIP · dialplan |
 | | ElevenLabs SIP BYOC | TCP / TLS | Fase 2 · `SIP BYOC endpoint (TCP/TLS)` |
@@ -252,7 +252,7 @@ flowchart TB
 | **Database** | MySQL | 5.7+ | Tablas `trunk_pool` · `voice_agents` · `voice_agent_tools` · `demos` · `external_resource_retries` |
 | | mysql2 (Node) | 3.11.3 | Connection pooling (10 conns) |
 | | ssh2-promise | 1.0.3 | Túnel SSH a VPS del cliente |
-| **Testing** | Jest | 29.7.0 | **2 119 tests passing** · 80 suites |
+| **Testing** | Jest | 29.7.0 | **2 778 tests passing** (11/2026) |
 | | @testing-library | latest | UI + concurrency + E2E |
 | **CI/CD** | GitHub Actions | — | tsc · eslint · jest · pre-deploy smoke |
 | | Cloudflare Tunnel | — | Staging seguro sin IP fija |
@@ -262,7 +262,7 @@ flowchart TB
 
 ## Workflows principales
 
-### Workflow A — Configuración de demo en menos de 2 minutos
+### Workflow A — Configuración de demo durante la reunión
 
 ```mermaid
 sequenceDiagram
@@ -431,10 +431,12 @@ sequenceDiagram
 
 ## Estado y madurez técnica
 
-- **Fase 1 en producción**: 50+ días sin reseteo · sin incidente · OpenAI Realtime via Legacy SIP PBX heredado del cliente.
-- **Fase 2 en staging completado**: branch aislado (`kamil_v2` + sub-ramas `f2/*`) con ElevenLabs Conversational AI + SIP BYOC + 3 agentes especializados + Knowledge Base nativa + SMS gate. Pendiente kickoff de cliente.
-- **32 ADRs versionadas** con plantilla fija (contexto · decisión · alternativas evaluadas · consecuencias · plan rollout · plan rollback).
-- **2 119 tests passing** · 80 test suites Jest · 0 skipped · cobertura UI + concurrencia + E2E + contract validators.
+- **Entrega cerrada (noviembre de 2026)**: el código se entregó al cliente como copia limpia verificada (compilación, lint y equivalencia fichero a fichero del código transpilado frente al que corría en producción). El caso queda como entrega cerrada.
+
+- **Fase 2 en producción desde el 30/06/2026**: ElevenLabs Conversational AI + SIP BYOC + 3 agentes especializados + Knowledge Base nativa + SMS gate, desarrollada en branch aislado (`kamil_v2` + sub-ramas `f2/*`) sin tocar la Fase 1.
+- **Fase 1** (OpenAI Realtime via Legacy SIP PBX heredado del cliente): en producción hasta septiembre de 2026.
+- **30+ ADRs versionadas** con plantilla fija (contexto · decisión · alternativas evaluadas · consecuencias · plan rollout · plan rollback).
+- **2 778 tests passing** (noviembre de 2026) · Jest · 0 skipped · cobertura UI + concurrencia + E2E + contract validators.
 - **20+ invariantes Fase 2** documentadas antes de kickoff (INV-001 a INV-022) — desde anti-prompt-injection hasta gestión de cuotas, validación de KB, multi-engine coexistence.
 - **5 integraciones externas** estables: OpenAI · ElevenLabs · Legacy SIP PBX · N8N · Google Calendar · SMS.
 - **3 generadores dinámicos de prompts** (`templates.ts` F1 + `templates_eleven.ts` F2) con 3 000+ líneas combinadas.
@@ -505,7 +507,7 @@ Protocolo de documentación detallado (arc42 + C4 + ADR + runbooks + postmortems
 **Kamil Slodki** — Valencia, España
 
 - Email: `solutions.satdata@gmail.com`
-- LinkedIn: [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)
+- LinkedIn: [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)
 - Portfolio: [satdata-portfolio](https://github.com/KamilSlodki/satdata-portfolio)
 
 Disponible para **founding / staff AI roles** (remote · full-time + equity) y **B2B consulting / fractional CTO engagements** (retainer · day-rate · proyectos cerrados). Para consultas técnicas concretas, briefings de proyecto o detalles de compensación, escribir directamente al email comercial.
